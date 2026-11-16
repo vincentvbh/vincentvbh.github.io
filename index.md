@@ -1,5 +1,11 @@
 
-[TCHES 2027, Cycle 2](https://ches.iacr.org/2027) is opened for [submissions](https://submit.iacr.org/tches2027_2/). [Deadline](https://ches.iacr.org/2027/callforpapers.php) October 15, AOE.
+# News
+
+[TCHES 2027, Cycle 3](https://ches.iacr.org/2027) will be opened for [submissions](https://submit.iacr.org/tches2027_3/). [Deadline](https://ches.iacr.org/2027/callforpapers.php) January 15, AOE.
+
+[Bounds of Falcon’s Fast Fourier Sampler with Fixed-Point Arithmetic](https://vincentvbh.github.io/papers/ffsampling_formal.pdf) released.
+
+# One-sentence
 
 **Cryptographic engineer specializing in fast cryptographic implementations —
 from Cortex-M microcontrollers to Apple-M1/Armv8-A vector units and H100 GPUs
