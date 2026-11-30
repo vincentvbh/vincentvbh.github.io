@@ -35,7 +35,7 @@ refinement and hand-written assembly.
 
 ## Curriculum Vitae
 - [Academic CV](./CV_academic.pdf) (version 2026-08-26).
-- [Industry CV](./CV_industry.pdf) (version 2026-08-26).
+- [Industry CV](./CV_industry.pdf) (version 2026-11-30).
 
 # Details
 
